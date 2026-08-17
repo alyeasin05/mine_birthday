@@ -1,0 +1,13 @@
+:root{--primary:#f472b6;--accent:#60a5fa;--bg:#0f172a;--text:#f1f5f9}
+.birthday-section{position:relative;min-height:70vh;width:100%;display:flex;align-items:center;justify-content:center;box-sizing:border-box;padding:40px 20px;color:var(--text);text-align:center}
+.section-inner,.chat-card,.quote-card,.profile-card{max-width:760px;width:min(92%,760px);margin:auto}
+.greeting-section h1{font-size:clamp(48px,10vw,100px);margin:8px 0}.eyebrow{font-size:24px;color:var(--primary)}.subtitle{font-size:20px;opacity:.85}
+.countdown-number{font-size:clamp(100px,22vw,220px);font-weight:700;color:var(--primary)}.countdown-go{font-size:100px}
+.announcement-section h2,.closing-section h2{font-size:clamp(34px,7vw,72px)}
+.chat-card,.quote-card,.profile-card{padding:30px;border:1px solid color-mix(in srgb,var(--text) 15%,transparent);border-radius:24px;background:color-mix(in srgb,var(--bg) 80%,white 4%);box-shadow:0 20px 60px #0003}
+.chat-name{font-weight:700;color:var(--primary);margin-bottom:16px}.chat-message{font-size:22px;line-height:1.6;min-height:70px}.chat-send,.replay-btn{margin-top:24px;padding:12px 22px;border:0;border-radius:999px;background:var(--primary);color:white;cursor:pointer;font-size:16px}
+.ideas-lines p{font-size:clamp(22px,4vw,36px);margin:16px 0}.big-letters{font-size:80px;font-weight:700;color:var(--primary)}
+.quote-mark{font-size:80px;color:var(--primary)}blockquote{font-size:clamp(24px,4vw,40px);line-height:1.4;margin:0 0 20px}cite{opacity:.8}
+.stars-section,.balloons-section,.fireworks-section,.confetti-section{position:fixed;inset:0;min-height:100vh;pointer-events:none;z-index:10;overflow:hidden}
+.star{position:absolute;color:var(--text);opacity:.7}.balloon{position:absolute}.firework{position:absolute;color:var(--primary);text-shadow:0 0 20px var(--accent)}.confetti-piece{position:absolute;color:var(--primary)}
+.profile-card img{width:min(280px,70vw);height:min(280px,70vw);object-fit:cover;border-radius:50%;border:5px solid var(--primary);box-shadow:0 0 40px #0005}.profile-card h2{font-size:42px;margin:20px 0 10px}.profile-card p{font-size:20px;line-height:1.6}
